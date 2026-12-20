@@ -131,6 +131,7 @@ Hand-picked servers tested for quality, reliability, and usefulness. Each has be
 | [**Linear**](https://github.com/linear/linear-mcp-server) | Issue tracking, project management | `npx @linear/mcp-server` | ![Medium](https://img.shields.io/badge/-Medium-yellow) | CD CC CU WS CN | Official server. Manage issues and projects with AI. |
 | [**Google Drive**](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive) | Search and access Google Drive files | `npx @modelcontextprotocol/server-gdrive` | ![Medium](https://img.shields.io/badge/-Medium-yellow) | CD CC CU WS CN CL | Official reference. OAuth setup required. |
 | [**Obsidian**](https://github.com/smithery-ai/mcp-obsidian) | Read/search Obsidian vault notes | `npx mcp-obsidian` | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) | CD CC CU WS CN | Bridge your knowledge base to AI. Local vault access. |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - | - | - |
 
 ---
 
