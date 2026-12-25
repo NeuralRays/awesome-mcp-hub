@@ -233,6 +233,7 @@ Tools for understanding, searching, and analyzing codebases.
 | [Exa](https://github.com/exa-labs/exa-mcp-server) | AI-native search engine | See repo | TS | ![Medium](https://img.shields.io/badge/-Medium-yellow) |
 | [SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) | Self-hosted meta search engine | See repo | PY | ![Advanced](https://img.shields.io/badge/-Advanced-red) |
 | [Tavily](https://github.com/tavily-ai/tavily-mcp) | AI-optimized search with real-time results | See repo | PY | ![Medium](https://img.shields.io/badge/-Medium-yellow) |
+| [Leadsets](https://github.com/leadsets/leadsets-mcp) | B2B contact and company data MCP server (250M+ people, 80M+ companies, email verification) | Remote (`https://mcp.leadsets.ai`) | TS | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) |
 
 ### API Integration
 
