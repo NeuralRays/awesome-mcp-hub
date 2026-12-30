@@ -229,6 +229,7 @@ Tools for understanding, searching, and analyzing codebases.
 
 | Server | Description | Install | Lang | Difficulty |
 |--------|------------|---------|------|------------|
+| [Altworthy](https://github.com/robertkeus/altworthy-mcp) | Find alternatives to Big Tech apps and compare ownership, licensing and prices with dated sources | `claude mcp add --transport http altworthy https://altworthy.com/mcp` | RS | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) |
 | [Brave Search](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search) | Official — Web and local search via Brave API | `npx @modelcontextprotocol/server-brave-search` | TS | ![Medium](https://img.shields.io/badge/-Medium-yellow) |
 | [Exa](https://github.com/exa-labs/exa-mcp-server) | AI-native search engine | See repo | TS | ![Medium](https://img.shields.io/badge/-Medium-yellow) |
 | [SearXNG](https://github.com/ihor-sokoliuk/mcp-searxng) | Self-hosted meta search engine | See repo | PY | ![Advanced](https://img.shields.io/badge/-Advanced-red) |
