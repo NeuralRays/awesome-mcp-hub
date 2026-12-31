@@ -423,6 +423,7 @@ Tools for understanding, searching, and analyzing codebases.
 | Server | Description | Install | Lang | Difficulty |
 |--------|------------|---------|------|------------|
 | [filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem) | Official — local file read/write with security boundaries | `npx @modelcontextprotocol/server-filesystem` | TS | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) |
+| The [Jobs API](https://github.com/thejobsapi/mcp-server) | Suggest cities and search job postings by title, location and remote status. | `npx -y --package=https://github.com/thejobsapi/mcp-server/releases/download/v1.1.0/thejobsapi-mcp-1.1.0.tgz thejobsapi-mcp` | TS | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) |
 | [time-node-mcp](https://github.com/davidan90/time-node-mcp) | Timezone-aware date and time operations | See repo | TS | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) |
 | [website-downloader](https://github.com/pskill9/website-downloader) | Download entire websites using wget | See repo | TS | ![Easy](https://img.shields.io/badge/-Easy-brightgreen) |
 
